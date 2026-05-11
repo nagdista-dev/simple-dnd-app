@@ -47,13 +47,13 @@ src/
 Clone the project:
 
 ```bash
-git clone https://github.com/your-username/your-repo-name.git
+git clone https://github.com/nagdista-dev/simple-dnd-app.git
 ```
 
 Go to project directory:
 
 ```bash
-cd your-repo-name
+cd simple-dnd-app
 ```
 
 Install dependencies:
@@ -121,11 +121,3 @@ When dragging ends:
 This project is open source and available under the MIT License.
 
 ---
-
-If you want, I can also:
-
-* Add a **professional banner**
-* Convert it into a **fancy README with badges**
-* Or optimize it for **portfolio presentation**
-
-Just tell me 👍
