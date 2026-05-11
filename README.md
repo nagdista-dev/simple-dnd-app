@@ -1,16 +1,132 @@
-# React + Vite
+Here’s a clean, professional GitHub README for your project 👇
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+---
 
-Currently, two official plugins are available:
+# React DnD Kit Users List
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+A simple drag-and-drop user list built with **React**, **TypeScript-ready structure**, **Tailwind CSS**, and **@dnd-kit**.
+Users can be reordered vertically using smooth drag-and-drop interactions.
 
-## React Compiler
+---
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## 🚀 Features
 
-## Expanding the ESLint configuration
+* Drag & drop reordering (vertical list)
+* Smooth animations during drag
+* Clean UI with Tailwind CSS
+* Modular component structure
+* Built using modern DnD library (`@dnd-kit`)
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+---
+
+## 🛠️ Tech Stack
+
+* React
+* Tailwind CSS
+* @dnd-kit/core
+* @dnd-kit/sortable
+* @dnd-kit/utilities
+
+---
+
+## 📁 Project Structure
+
+```
+src/
+ ├── components/
+ │    ├── UsersList.jsx
+ │    └── UserItem.jsx
+ ├── data.js
+ ├── App.jsx
+ └── index.css
+```
+
+---
+
+## ⚙️ Installation
+
+Clone the project:
+
+```bash
+git clone https://github.com/your-username/your-repo-name.git
+```
+
+Go to project directory:
+
+```bash
+cd your-repo-name
+```
+
+Install dependencies:
+
+```bash
+npm install
+```
+
+---
+
+## ▶️ Run the Project
+
+```bash
+npm run dev
+```
+
+Then open:
+
+```
+http://localhost:5173
+```
+
+---
+
+## 🧠 How It Works
+
+* The list of users is stored in React state.
+* `DndContext` handles drag lifecycle.
+* `SortableContext` defines sortable items.
+* `useSortable` enables drag behavior for each item.
+* `arrayMove()` updates the array order after drag ends.
+* `restrictToVerticalAxis` keeps movement vertical only.
+
+---
+
+## 📌 Key Logic
+
+### Reordering Items
+
+When dragging ends:
+
+* Get dragged item (`active.id`)
+* Get target position (`over.id`)
+* Find their indexes
+* Reorder using `arrayMove`
+
+---
+
+## 🎯 What I Learned
+
+* How to use `@dnd-kit` for sortable lists
+* Managing state during drag events
+* Working with `useSortable` hook
+* Improving UI interaction with smooth drag UX
+
+---
+
+## 📷 Preview
+
+![alt text](image.png)
+---
+
+## 📄 License
+
+This project is open source and available under the MIT License.
+
+---
+
+If you want, I can also:
+
+* Add a **professional banner**
+* Convert it into a **fancy README with badges**
+* Or optimize it for **portfolio presentation**
+
+Just tell me 👍
